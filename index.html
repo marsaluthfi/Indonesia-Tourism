@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Indonesian Tourism: Panduan wisata Bali, Danau Toba, Gunung Rinjani, Pegunungan Jayawijaya, dan Lombok lengkap dengan kebudayaan, hotel, dan simulasi pemesanan.">
+  <title>Indonesian Tourism | Bali, Danau Toba, Rinjani, Jayawijaya, dan Lombok</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#beranda">
+        <span class="brand-mark" aria-hidden="true">IT</span>
+        <span class="brand-text">Indonesian Tourism</span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="navigasi-utama"
+        aria-label="Buka menu navigasi"
+      >
+        <span class="menu-bar" aria-hidden="true"></span>
+        <span class="menu-bar" aria-hidden="true"></span>
+        <span class="menu-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="navigasi-utama" class="site-nav" aria-label="Navigasi utama">
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#budaya">Kebudayaan</a></li>
+          <li><a href="#wisata">Tempat Wisata</a></li>
+          <li><a href="#hotel">Daftar Hotel</a></li>
+          <li><a href="#transaksi" class="nav-cta">Pesan Wisata</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <section id="beranda" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="hero-location">Nusantara, Indonesia</p>
+          <h1>Indonesian Tourism: Lima Destinasi Unggulan dari Sumatera hingga Papua</h1>
+          <p class="hero-lead">
+            Jelajahi kekayaan alam dan tradisi Indonesia melalui lima tujuan utama: Bali, Danau Toba, Gunung Rinjani, Pegunungan Jayawijaya, dan Wisata Lombok. Informasi kebudayaan etnik, pilihan akomodasi, serta formulir pemesanan tersedia dalam satu halaman.
+          </p>
+          <div class="hero-actions">
+            <a href="#transaksi" class="btn btn-primary">Rencanakan Perjalanan</a>
+            <a href="#wisata" class="btn btn-secondary">Jelajahi 5 Destinasi</a>
+          </div>
+          <dl class="hero-facts">
+            <div>
+              <dt>Cakupan Wilayah</dt>
+              <dd>Sumatera Utara, Bali, NTB, Papua Tengah</dd>
+            </div>
+            <div>
+              <dt>Fokus Informasi</dt>
+              <dd>Budaya Etnik, Destinasi, Hotel, Transaksi</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="images/danau-toba-hero.jpg"
+            alt="Panorama Danau Toba dikelilingi perbukitan hijau di Sumatera Utara"
+            width="1400"
+            height="933"
+            fetchpriority="high"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="budaya" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Kebudayaan Daerah Indonesia</h2>
+            <p class="section-desc">
+              Setiap wilayah wisata menyimpan keistimewaan etnik berupa tarian sakral, upacara adat, serta tradisi tenun dan sistem sosial yang diwariskan turun-temurun.
+            </p>
+          </div>
+          <div class="filter-group" role="tablist" aria-label="Filter kategori kebudayaan">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-culture-filter="semua">Semua</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-culture-filter="tarian">Tarian</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-culture-filter="upacara">Upacara</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-culture-filter="tradisi">Tradisi</button>
+          </div>
+        </div>
+
+        <div class="culture-grid" id="culture-list">
+          <article class="culture-card" data-culture="tarian">
+            <div class="media-frame">
+              <img
+                src="images/tari-kecak-bali.jpg"
+                alt="Pertunjukan Tari Kecak oleh puluhan penari di tebing Uluwatu, Bali"
+                width="900"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="tag">Tarian Bali</span>
+              <h3>Tari Kecak dan Tari Pendet</h3>
+              <p>
+                Tari Kecak dimainkan oleh puluhan penari laki-laki yang duduk melingkar sambil menyerukan irama cak tanpa alat musik, mengisahkan wiracarita Ramayana. Tari Pendet menjadi tarian penyambutan dan persembahan di pura dengan gerakan tangan dan mata yang ekspresif.
+              </p>
+            </div>
+          </article>
+
+          <article class="culture-card" data-culture="tarian">
+            <div class="media-frame">
+              <img
+                src="images/tari-tortor-toba.jpg"
+                alt="Penari mengenakan busana adat dan kain Ulos saat membawakan Tari Tor-Tor Batak Toba"
+                width="900"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="tag">Tarian Sumatera Utara</span>
+              <h3>Tari Tor-Tor dan Gondang Sabangunan</h3>
+              <p>
+                Tarian tradisional suku Batak Toba yang mengandalkan gerakan tangan berselendang Ulos dan hentakan kaki mengikuti tabuhan Gondang Sabangunan. Tarian ini hadir dalam penyambutan tamu kehormatan, pesta adat, dan penghormatan leluhur.
+              </p>
+            </div>
+          </article>
+
+          <article class="culture-card" data-culture="upacara">
+            <div class="media-frame">
+              <img
+                src="images/sigale-gale-tomok.jpg"
+                alt="Pertunjukan patung kayu tradisional Sigale-gale di Desa Tomok, Pulau Samosir"
+                width="900"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="tag">Upacara Batak Toba</span>
+              <h3>Mangokal Holi dan Sigale-gale</h3>
+              <p>
+                Mangokal Holi adalah upacara sakral pemindahan tulang-belulang leluhur ke bangunan tugu keluarga sebagai tanda hormat tertinggi. Di Pulau Samosir, pertunjukan patung kayu Sigale-gale juga menjadi warisan ritual kematian bangsawan yang kini dilestarikan bagi wisatawan.
+              </p>
+            </div>
+          </article>
+
+          <article class="culture-card" data-culture="upacara">
+            <div class="media-frame">
+              <img
+                src="images/subak-tegallalang-bali.jpg"
+                alt="Pelinggih Subak di persawahan terasering Tegallalang, Gianyar, Bali"
+                width="900"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="tag">Upacara dan Sistem Bali</span>
+              <h3>Upacara Ngaben dan Sistem Subak</h3>
+              <p>
+                Ngaben merupakan upacara kremasi suci umat Hindu Bali untuk menyucikan roh leluhur menuju alam keabadian. Kehidupan agraris Bali juga ditopang sistem irigasi Subak yang memadukan pengaturan air sawah dengan ritual persembahan di pura persawahan.
+              </p>
+            </div>
+          </article>
+
+          <article class="culture-card" data-culture="tradisi">
+            <div class="media-frame">
+              <img
+                src="images/tenun-ulos-samosir.jpg"
+                alt="Penenun tradisional membuat kain Ulos khas Batak di Pulau Samosir"
+                width="900"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="tag">Tradisi Batak Toba</span>
+              <h3>Tenun Kain Ulos dan Dalihan Na Tolu</h3>
+              <p>
+                Kain Ulos ditenun secara manual menggunakan alat tenun bukan mesin dan diberikan sebagai simbol kehangatan serta restu. Interaksi sosialnya berpegang pada falsafah Dalihan Na Tolu yang menjaga keseimbangan hubungan antarmarga.
+              </p>
+            </div>
+          </article>
+
+          <article class="culture-card" data-culture="tradisi">
+            <div class="media-frame">
+              <img
+                src="images/desa-sade-lombok.jpg"
+                alt="Rumah adat beratap alang-alang suku Sasak di Desa Sade, Lombok"
+                width="900"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="tag">Tradisi Sasak dan Papua</span>
+              <h3>Tenun Songket Sasak dan Bakar Batu Papua</h3>
+              <p>
+                Masyarakat Sasak di Desa Sade, Lombok, mempertahankan rumah adat Bale Tani serta tradisi menenun kain songket secara manual. Sementara di pegunungan tengah Papua sekitar Jayawijaya, tradisi Bakar Batu (Barapen) menjadi upacara syukur dan persaudaraan dengan memasak bersama di atas batu panas.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <p id="culture-empty" class="empty-state" hidden>Tidak ada data kebudayaan untuk kategori ini.</p>
+      </div>
+    </section>
+
+    <section id="wisata" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Lima Tempat Wisata Terbaik</h2>
+            <p class="section-desc">
+              Destinasi alam dan budaya paling ikonik di Indonesia yang mencakup pesisir tropis, kaldera vulkanik, hingga puncak bersalju abadi di timur Nusantara.
+            </p>
+          </div>
+        </div>
+
+        <div class="destination-layout">
+          <article class="destination-featured">
+            <div class="media-frame media-tall">
+              <img
+                src="images/tanah-lot-bali.jpg"
+                alt="Pura Tanah Lot berdiri di atas batu karang di tepi laut Bali saat senja"
+                width="1200"
+                height="800"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="tag">Bali</span>
+              <h3>Pulau Bali: Tanah Lot, Ubud, dan Uluwatu</h3>
+              <p>
+                Bali memadukan wisata pantai, pura bersejarah di atas tebing laut seperti Tanah Lot dan Uluwatu, serta lanskap persawahan terasering Tegallalang di Ubud. Kesenian tari, upacara keagamaan, dan keramahan desa wisata menjadi daya tarik utama bagi wisatawan domestik maupun mancanegara.
+              </p>
+              <p class="meta-line">Lokasi: Provinsi Bali</p>
+            </div>
+          </article>
+
+          <div class="destination-grid-four">
+            <article class="destination-card">
+              <div class="media-frame">
+                <img
+                  src="images/pulau-samosir-toba.jpg"
+                  alt="Panorama Pulau Samosir di tengah perairan biru Danau Toba"
+                  width="900"
+                  height="600"
+                  loading="lazy"
+                >
+              </div>
+              <div class="card-body">
+                <span class="tag">Sumatera Utara</span>
+                <h3>Danau Toba dan Pulau Samosir</h3>
+                <p>
+                  Kaldera vulkanik terbesar di Indonesia dengan Pulau Samosir di tengahnya. Pengunjung dapat menjelajahi Desa Tomok, Bukit Holbung, serta Air Terjun Sipiso-piso di tepi utara danau.
+                </p>
+                <p class="meta-line">Lokasi: Parapat dan Kabupaten Samosir</p>
+              </div>
+            </article>
+
+            <article class="destination-card">
+              <div class="media-frame">
+                <img
+                  src="images/gunung-rinjani.jpg"
+                  alt="Kawah Gunung Rinjani dengan Danau Segara Anak dan kerucut Gunung Barujari"
+                  width="900"
+                  height="600"
+                  loading="lazy"
+                >
+              </div>
+              <div class="card-body">
+                <span class="tag">Nusa Tenggara Barat</span>
+                <h3>Gunung Rinjani dan Segara Anak</h3>
+                <p>
+                  Gunung berapi setinggi 3.726 meter di atas permukaan laut yang memiliki danau kawah biru Segara Anak dan pemandian air panas alami di jalur pendakian Sembalun maupun Senaru.
+                </p>
+                <p class="meta-line">Lokasi: Taman Nasional Gunung Rinjani, Lombok</p>
+              </div>
+            </article>
+
+            <article class="destination-card">
+              <div class="media-frame">
+                <img
+                  src="images/puncak-jaya-jayawijaya.jpg"
+                  alt="Tebing batu kapur terjal Puncak Jaya atau Carstensz Pyramid di Pegunungan Jayawijaya"
+                  width="900"
+                  height="600"
+                  loading="lazy"
+                >
+              </div>
+              <div class="card-body">
+                <span class="tag">Papua Tengah</span>
+                <h3>Pegunungan Jayawijaya (Puncak Jaya)</h3>
+                <p>
+                  Puncak tertinggi di Indonesia (4.884 mdpl) sekaligus bagian dari Seven Summits dunia. Terkenal dengan tebing kapur Carstensz Pyramid dan hamparan gletser tropis di Taman Nasional Lorentz.
+                </p>
+                <p class="meta-line">Lokasi: Pegunungan Sudirman, Papua Tengah</p>
+              </div>
+            </article>
+
+            <article class="destination-card">
+              <div class="media-frame">
+                <img
+                  src="images/kuta-mandalika-lombok.jpg"
+                  alt="Garis pantai berpasir putih dan perbukitan hijau di Pantai Kuta Mandalika, Lombok"
+                  width="900"
+                  height="600"
+                  loading="lazy"
+                >
+              </div>
+              <div class="card-body">
+                <span class="tag">Nusa Tenggara Barat</span>
+                <h3>Wisata Lombok: Mandalika dan Gili Trawangan</h3>
+                <p>
+                  Menawarkan pesisir berpasir butiran merica di Kuta Mandalika, wisata menyelam bebas kendaraan bermotor di Gili Trawangan, serta kunjungan budaya ke Desa Adat Sade.
+                </p>
+                <p class="meta-line">Lokasi: Lombok Tengah dan Lombok Utara</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hotel" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Daftar Hotel Favorit</h2>
+            <p class="section-desc">
+              Pilihan akomodasi tepercaya di sekitar lima destinasi utama lengkap dengan alamat wilayah, fasilitas, estimasi tarif per malam, dan informasi menginap.
+            </p>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter wilayah hotel">
+            <button type="button" class="filter-btn is-active" data-hotel-filter="semua">Semua Wilayah</button>
+            <button type="button" class="filter-btn" data-hotel-filter="bali">Bali</button>
+            <button type="button" class="filter-btn" data-hotel-filter="toba">Danau Toba</button>
+            <button type="button" class="filter-btn" data-hotel-filter="lombok-rinjani">Lombok dan Rinjani</button>
+            <button type="button" class="filter-btn" data-hotel-filter="jayawijaya">Jayawijaya</button>
+          </div>
+        </div>
+
+        <div class="hotel-grid" id="hotel-list">
+          <article class="hotel-card" data-area="bali">
+            <div>
+              <div class="hotel-header">
+                <span class="tag">Bali</span>
+                <h3>The Kayon Resort Ubud</h3>
+                <p class="hotel-price" data-assumed="true">Estimasi Rp2.400.000 / malam</p>
+              </div>
+              <dl class="hotel-details">
+                <div>
+                  <dt>Alamat</dt>
+                  <dd>Jl. Raya Kendran, Tegallalang, Gianyar, Bali</dd>
+                </div>
+                <div>
+                  <dt>Fasilitas</dt>
+                  <dd>Kolam renang bertingkat menghadap lembah, layanan spa, paviliun yoga, restoran, antar-jemput pusat Ubud, Wi-Fi.</dd>
+                </div>
+                <div>
+                  <dt>Info Penting</dt>
+                  <dd>Berada di area perbukitan asri sekitar 15 menit dari pusat Ubud. Check-in 14.00 WITA, check-out 12.00 WITA (estimasi standar).</dd>
+                </div>
+              </dl>
+            </div>
+            <button type="button" class="btn btn-outline select-hotel-btn" data-hotel-id="kayon-bali">
+              Pilih Hotel Ini
+            </button>
+          </article>
+
+          <article class="hotel-card" data-area="toba">
+            <div>
+              <div class="hotel-header">
+                <span class="tag">Danau Toba</span>
+                <h3>KHAS Parapat Hotel</h3>
+                <p class="hotel-price" data-assumed="true">Estimasi Rp650.000 / malam</p>
+              </div>
+              <dl class="hotel-details">
+                <div>
+                  <dt>Alamat</dt>
+                  <dd>Jl. Marihat, Girsang Sipangan Bolon, Simalungun, Sumatera Utara</dd>
+                </div>
+                <div>
+                  <dt>Fasilitas</dt>
+                  <dd>Kolam renang outdoor, balkon pribadi menghadap danau, Onang-Onang Restaurant, layanan spa, akses tepi danau, Wi-Fi.</dd>
+                </div>
+                <div>
+                  <dt>Info Penting</dt>
+                  <dd>Dekat dengan Pelabuhan Feri Ajibata untuk penyeberangan ke Pulau Samosir. Check-in 14.00 WIB, check-out 12.00 WIB.</dd>
+                </div>
+              </dl>
+            </div>
+            <button type="button" class="btn btn-outline select-hotel-btn" data-hotel-id="khas-parapat">
+              Pilih Hotel Ini
+            </button>
+          </article>
+
+          <article class="hotel-card" data-area="lombok-rinjani">
+            <div>
+              <div class="hotel-header">
+                <span class="tag">Lombok</span>
+                <h3>Katamaran Hotel dan Resort</h3>
+                <p class="hotel-price" data-assumed="true">Estimasi Rp1.650.000 / malam</p>
+              </div>
+              <dl class="hotel-details">
+                <div>
+                  <dt>Alamat</dt>
+                  <dd>Jl. Raya Senggigi, Batu Layar, Lombok Barat, NTB</dd>
+                </div>
+                <div>
+                  <dt>Fasilitas</dt>
+                  <dd>Akses pantai langsung, dua kolam renang infinity, restoran tepi laut, layanan tur Gili Trawangan, pusat kebugaran.</dd>
+                </div>
+                <div>
+                  <dt>Info Penting</dt>
+                  <dd>Lokasi strategis di pesisir barat Lombok dengan akses mudah menuju pelabuhan penyeberangan kawasan Gili.</dd>
+                </div>
+              </dl>
+            </div>
+            <button type="button" class="btn btn-outline select-hotel-btn" data-hotel-id="katamaran-lombok">
+              Pilih Hotel Ini
+            </button>
+          </article>
+
+          <article class="hotel-card" data-area="lombok-rinjani">
+            <div>
+              <div class="hotel-header">
+                <span class="tag">Gunung Rinjani</span>
+                <h3>Rinjani Lodge Senaru</h3>
+                <p class="hotel-price" data-assumed="true">Estimasi Rp1.100.000 / malam</p>
+              </div>
+              <dl class="hotel-details">
+                <div>
+                  <dt>Alamat</dt>
+                  <dd>Jl. Pariwisata Senaru, Bayan, Lombok Utara, NTB</dd>
+                </div>
+                <div>
+                  <dt>Fasilitas</dt>
+                  <dd>Kolam renang infinity menghadap lembah Rinjani, restoran masakan lokal, teras pribadi, jasa pemandu pendakian resmi.</dd>
+                </div>
+                <div>
+                  <dt>Info Penting</dt>
+                  <dd>Berada di kaki jalur pendakian Senaru dan dekat dengan Air Terjun Sendang Gile serta Tiu Kelep.</dd>
+                </div>
+              </dl>
+            </div>
+            <button type="button" class="btn btn-outline select-hotel-btn" data-hotel-id="rinjani-lodge">
+              Pilih Hotel Ini
+            </button>
+          </article>
+
+          <article class="hotel-card" data-area="jayawijaya">
+            <div>
+              <div class="hotel-header">
+                <span class="tag">Gerbang Jayawijaya</span>
+                <h3>Swiss-Belinn Timika</h3>
+                <p class="hotel-price" data-assumed="true">Estimasi Rp980.000 / malam</p>
+              </div>
+              <dl class="hotel-details">
+                <div>
+                  <dt>Alamat</dt>
+                  <dd>Jl. Cendrawasih, Mimika Baru, Mimika, Papua Tengah</dd>
+                </div>
+                <div>
+                  <dt>Fasilitas</dt>
+                  <dd>Kamar ber-AC, restoran, ruang pertemuan persiapan ekspedisi, layanan binatu, antar-jemput Bandara Mozes Kilangin.</dd>
+                </div>
+                <div>
+                  <dt>Info Penting</dt>
+                  <dd>Menjadi titik transit utama bagi wisatawan dan tim pendaki sebelum melanjutkan penerbangan perintis menuju Pegunungan Jayawijaya.</dd>
+                </div>
+              </dl>
+            </div>
+            <button type="button" class="btn btn-outline select-hotel-btn" data-hotel-id="swissbel-timika">
+              Pilih Hotel Ini
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="transaksi" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Transaksi Pemesanan Wisata</h2>
+            <p class="section-desc">
+              Wisatawan yang ingin berkunjung dapat memilih hotel, menentukan paket wisata wilayah Nusantara, menghitung total estimasi biaya, dan memproses reservasi melalui formulir ini.
+            </p>
+          </div>
+        </div>
+
+        <div class="booking-layout">
+          <form id="booking-form" class="booking-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nama-tamu">Nama Lengkap</label>
+                <input id="nama-tamu" name="namaTamu" type="text" autocomplete="name" placeholder="Contoh: Budi Santoso" required>
+                <p class="field-error" id="error-nama" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="email-tamu">Email Kontak</label>
+                <input id="email-tamu" name="emailTamu" type="email" autocomplete="email" placeholder="nama@domain.example" required>
+                <p class="field-error" id="error-email" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="pilihan-hotel">Pilih Hotel Favorit</label>
+                <select id="pilihan-hotel" name="pilihanHotel" required>
+                  <option value="kayon-bali">The Kayon Resort Ubud, Bali (Rp2.400.000 / malam)</option>
+                  <option value="khas-parapat">KHAS Parapat Hotel, Danau Toba (Rp650.000 / malam)</option>
+                  <option value="katamaran-lombok">Katamaran Hotel dan Resort, Lombok (Rp1.650.000 / malam)</option>
+                  <option value="rinjani-lodge">Rinjani Lodge Senaru, Rinjani (Rp1.100.000 / malam)</option>
+                  <option value="swissbel-timika">Swiss-Belinn Timika, Gerbang Jayawijaya (Rp980.000 / malam)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="paket-wisata">Paket Aktivitas Wisata</label>
+                <select id="paket-wisata" name="paketWisata">
+                  <option value="tanpa-paket">Tanpa Paket Tambahan (Rp0)</option>
+                  <option value="paket-bali">Tur Budaya Tanah Lot dan Tari Kecak Bali (Rp450.000 / orang)</option>
+                  <option value="paket-toba">Jelajah Pulau Samosir dan Bukit Holbung Toba (Rp350.000 / orang)</option>
+                  <option value="paket-rinjani">Pendakian Gunung Rinjani dan Segara Anak 3H2M (Rp1.850.000 / orang)</option>
+                  <option value="paket-jayawijaya">Ekspedisi Pendampingan Pegunungan Jayawijaya (Rp8.500.000 / orang)</option>
+                  <option value="paket-lombok">Wisata Mandalika, Desa Sade, dan Gili Trawangan (Rp550.000 / orang)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row form-row-three">
+              <div class="field">
+                <label for="tanggal-checkin">Tanggal Check-in</label>
+                <input id="tanggal-checkin" name="tanggalCheckin" type="date" required>
+                <p class="field-error" id="error-tanggal" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="jumlah-malam">Lama Menginap (Malam)</label>
+                <input id="jumlah-malam" name="jumlahMalam" type="number" min="1" max="14" value="2" required>
+                <p class="field-error" id="error-malam" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="jumlah-tamu">Jumlah Wisatawan</label>
+                <input id="jumlah-tamu" name="jumlahTamu" type="number" min="1" max="10" value="2" required>
+                <p class="field-error" id="error-tamu" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="catatan-tamu">Catatan Kebutuhan (Opsional)</label>
+              <textarea id="catatan-tamu" name="catatanTamu" rows="3" placeholder="Contoh: Permintaan antar-jemput bandara, kebutuhan peralatan pendakian, atau kamar keluarga"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="submit-booking">Proses Transaksi Pemesanan</button>
+              <button type="button" class="btn btn-secondary" id="reset-booking">Reset Formulir</button>
+            </div>
+          </form>
+
+          <aside class="booking-summary" aria-label="Ringkasan biaya dan bukti pemesanan">
+            <div id="live-estimate" class="summary-card">
+              <h3>Estimasi Biaya Perjalanan</h3>
+              <dl class="summary-list">
+                <div>
+                  <dt>Hotel Dipilih</dt>
+                  <dd id="summary-hotel">The Kayon Resort Ubud</dd>
+                </div>
+                <div>
+                  <dt>Biaya Kamar</dt>
+                  <dd id="summary-room-cost">Rp4.800.000</dd>
+                </div>
+                <div>
+                  <dt>Paket Wisata</dt>
+                  <dd id="summary-tour-cost">Rp0</dd>
+                </div>
+                <div class="summary-total">
+                  <dt>Total Estimasi</dt>
+                  <dd id="summary-total-cost">Rp4.800.000</dd>
+                </div>
+              </dl>
+              <p class="summary-note">
+                Tarif di atas merupakan estimasi simulasi untuk keperluan pemesanan wisata Nusantara.
+              </p>
+            </div>
+
+            <div id="receipt-card" class="receipt-card" hidden aria-live="polite">
+              <span class="tag tag-success">Transaksi Diproses</span>
+              <h3>Bukti Pemesanan Sementara</h3>
+              <dl class="summary-list" id="receipt-details"></dl>
+              <button type="button" class="btn btn-outline" id="new-booking-btn">Buat Pemesanan Baru</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand">Indonesian Tourism: Bali, Danau Toba, Rinjani, Jayawijaya, dan Lombok</p>
+        <p class="footer-meta">Tugas Studi Kasus Pemrograman Web 1. Kelompok: [Anggota 1], [Anggota 2], [Anggota 3].</p>
+      </div>
+      <p class="footer-credit">Foto oleh kontributor Wikimedia Commons (lisensi CC BY / CC BY-SA).</p>
+    </div>
+  </footer>
+</body>
+</html>
